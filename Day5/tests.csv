@@ -1,0 +1,25 @@
+question,expected_fact_id,expected_keyword
+When can I visit the restaurant?,F002,11:00 AM
+Is the restaurant open on Mondays?,F003,Monday
+Where can I find you?,F001,Lotus Garden
+What kinds of dishes do you serve?,F004,Starters
+How much does the paneer butter masala cost?,F008,Rs 280
+Which dish is the hottest on your menu?,F011,Very Hot
+What goes into your chicken biryani?,F012,saffron
+Do you have a black lentil dish?,F010,black lentils
+Which items do customers love the most?,F018,Butter Chicken
+Can I get my food brought to my house?,F019,6 km
+Is there a minimum amount for home delivery?,F019,Rs 300
+Can I pick up my order instead of dining in?,F020,20 minutes
+I need a table for 8 people. Do I have to book?,F021,6 or more
+Can I pay using UPI?,F022,UPI
+What is your phone number?,F023,+91
+Do you have a sweet dish for dessert?,F015,Gulab Jamun
+Is there any mango drink?,F016,mango
+How does your spice rating work?,F017,Mild
+I have a nut allergy. What should I do?,F024,allergies
+Is there somewhere to park my car?,F025,parking
+Do you serve a spinach kebab?,F007,spinach
+Which vegetarian rice dish do you have?,F013,Veg Biryani
+Do you have a starter made with curry leaves and chillies?,F006,curry leaves
+What bread goes well with the curries?,F014,Butter Naan

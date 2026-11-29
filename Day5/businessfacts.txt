@@ -1,0 +1,27 @@
+# SpiceRoute Restaurant - knowledge base (fictional business)
+# Format: FACT_ID | CATEGORY | FACT_TEXT
+F001 | LOCATION | SpiceRoute Restaurant is located at 24 Lotus Garden Road, Banjara Heights, Hyderabad, Telangana 500034.
+F002 | HOURS | SpiceRoute Restaurant is open from 11:00 AM to 10:00 PM every day except Monday.
+F003 | CLOSED_DAY | SpiceRoute Restaurant is closed every Monday for the weekly kitchen deep-clean and staff rest day, and it reopens on Tuesday at 11:00 AM.
+F004 | MENU_CATEGORIES | The SpiceRoute menu has six categories: Starters, Main Course, Breads, Rice and Biryani, Desserts and Beverages.
+F005 | MENU | Paneer Tikka (Veg, Starters) costs Rs 220. Ingredients: paneer, yogurt, bell peppers, onion and tandoori spices. Spice level: Medium.
+F006 | MENU | Chicken 65 (Non-Veg, Starters) costs Rs 260. Ingredients: boneless chicken, curry leaves, red chillies, ginger and garlic. Spice level: Hot.
+F007 | MENU | Hara Bhara Kebab (Veg, Starters) costs Rs 190. Ingredients: spinach, green peas, potato and mild spices. Spice level: Mild.
+F008 | MENU | Paneer Butter Masala (Veg, Main Course) costs Rs 280. Ingredients: paneer, tomato, butter, cream and cashew paste. Spice level: Mild.
+F009 | MENU | Butter Chicken (Non-Veg, Main Course) costs Rs 340. Ingredients: tandoori chicken, tomato, butter, cream and fenugreek leaves. Spice level: Mild.
+F010 | MENU | Dal Makhani (Veg, Main Course) costs Rs 240. Ingredients: black lentils, kidney beans, butter, cream and tomato. Spice level: Mild.
+F011 | MENU | Andhra Chicken Curry (Non-Veg, Main Course) costs Rs 360. Ingredients: chicken, Guntur red chillies, coconut, tamarind and curry leaves. Spice level: Very Hot. It is the spiciest dish on the menu.
+F012 | MENU | Hyderabadi Chicken Biryani (Non-Veg, Rice and Biryani) costs Rs 320. Ingredients: basmati rice, chicken, saffron, fried onions, mint and whole spices. Spice level: Medium.
+F013 | MENU | Veg Biryani (Veg, Rice and Biryani) costs Rs 260. Ingredients: basmati rice, mixed vegetables, saffron, mint and whole spices. Spice level: Medium.
+F014 | MENU | Butter Naan (Veg, Breads) costs Rs 60. Ingredients: refined flour, butter and yogurt. Spice level: Not spicy.
+F015 | MENU | Gulab Jamun (Veg, Desserts) costs Rs 120 per serving of two pieces. Ingredients: milk solids, sugar syrup and cardamom. Spice level: Not spicy.
+F016 | MENU | Mango Lassi (Veg, Beverages) costs Rs 110. Ingredients: ripe mango, yogurt, sugar and cardamom. Spice level: Not spicy.
+F017 | SPICE_LEVELS | SpiceRoute Restaurant uses four spice levels: Mild, Medium, Hot and Very Hot. Guests can ask the server to adjust the spice level of main-course dishes.
+F018 | POPULAR | The most popular dishes at SpiceRoute Restaurant are Hyderabadi Chicken Biryani, Butter Chicken and Paneer Tikka.
+F019 | DELIVERY | Home delivery is available within 6 km of the restaurant from 11:30 AM to 9:30 PM on days the restaurant is open. The minimum delivery order is Rs 300, the delivery charge is Rs 40, and delivery is free for orders above Rs 800.
+F020 | TAKEAWAY | Takeaway is available during opening hours. Takeaway orders placed by phone are usually ready in about 20 minutes.
+F021 | RESERVATION | Table reservations are recommended for groups of 6 or more guests and are accepted by phone for up to 20 guests. Reserved tables are held for 15 minutes. Walk-ins are welcome for smaller groups, subject to availability.
+F022 | PAYMENT | Accepted payment methods are cash, UPI, and credit or debit cards. Cheques are not accepted.
+F023 | CONTACT | Call SpiceRoute Restaurant at +91 90000 12345 or email hello@spiceroute.example. These are fictional contact details for the workshop.
+F024 | ALLERGY | Vegetarian and non-vegetarian dishes are prepared in separate sections of the kitchen. Many dishes contain dairy or nuts such as cashew paste, so guests with allergies should inform the server before ordering.
+F025 | FACILITIES | Free parking is available for up to 30 cars, and free Wi-Fi is available for dining guests. The restaurant is wheelchair accessible and has high chairs for children.
